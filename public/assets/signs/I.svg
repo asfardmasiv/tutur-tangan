@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+  <rect width="240" height="240" rx="28" fill="#E8F5E9"/>
+  <circle cx="120" cy="122" r="88" fill="#FFFFFF" stroke="#C8E6C9" stroke-width="3"/>
+  <!-- Wrist -->
+  <path d="M90 218 L94 176 L152 176 L156 218 Z" fill="#F4BE96" stroke="#2D2A26" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Extended Pinky Finger (right side, straight up) -->
+  <path d="M150 124 L156 54 C157 44, 173 44, 174 55 L172 134 C172 148, 162 162, 152 168 L146 142 Z" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Pinky joint crease -->
+  <path d="M157 86 L171 87" stroke="#C98A5E" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M155 108 L170 109" stroke="#C98A5E" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Palm base -->
+  <rect x="78" y="108" width="84" height="72" rx="26" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5"/>
+  <!-- Curled Index, Middle, Ring fingers -->
+  <rect x="80" y="102" width="24" height="44" rx="12" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4"/>
+  <rect x="104" y="100" width="24" height="46" rx="12" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4"/>
+  <rect x="128" y="104" width="23" height="42" rx="11.5" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4"/>
+  <!-- Thumb folded across curled fingers -->
+  <path d="M74 148 C72 134, 82 124, 96 125 L134 128 C144 129, 145 144, 134 147 L96 150 C84 152, 76 156, 74 148 Z" fill="#F4BE96" stroke="#2D2A26" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Upward indicator cue beside pinky -->
+  <path d="M188 92 L188 54 M181 62 L188 53 L195 62" stroke="#58CC02" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Build & render outputs
+dist/
+demo-video/out/
+*.mp4
+
+# Environment variables (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# Platform & OS
+.vercel/
+.DS_Store
+Thumbs.db
+*.log

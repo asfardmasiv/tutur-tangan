@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+  <rect width="240" height="240" rx="28" fill="#E8F5E9"/>
+  <circle cx="120" cy="122" r="88" fill="#FFFFFF" stroke="#C8E6C9" stroke-width="3"/>
+  <!-- Wrist -->
+  <path d="M88 218 L92 174 L148 174 L152 218 Z" fill="#F4BE96" stroke="#2D2A26" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Three extended fingers (Middle, Ring, Pinky) standing tall & spread -->
+  <path d="M112 114 L106 42 C105 32, 125 30, 126 40 L130 112 Z" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M132 116 L138 46 C139 36, 159 38, 158 48 L150 118 Z" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M148 124 L164 64 C167 54, 185 59, 182 69 L164 134 Z" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Palm base -->
+  <rect x="80" y="108" width="84" height="70" rx="26" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5"/>
+  <!-- Thumb & Index forming closed OK ring on the left -->
+  <path d="M84 114 C64 106, 56 124, 64 140 C72 154, 94 156, 106 142 C112 134, 108 118, 96 116 C86 114, 78 122, 78 130 C78 138, 86 142, 94 138" fill="#F4BE96" stroke="#2D2A26" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Pinch contact dot -->
+  <circle cx="88" cy="128" r="6" fill="#58CC02" stroke="#FFFFFF" stroke-width="2"/>
+  <!-- Upward guide cue for the 3 tall fingers -->
+  <path d="M118 24 L148 26 L176 42" stroke="#1CB0F6" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="5 5"/>
+</svg>

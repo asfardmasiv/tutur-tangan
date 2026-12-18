@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+  <rect width="240" height="240" rx="28" fill="#E8F5E9"/>
+  <circle cx="120" cy="122" r="88" fill="#FFFFFF" stroke="#C8E6C9" stroke-width="3"/>
+  <!-- Dynamic Z zig-zag motion trail with arrow -->
+  <path d="M74 64 L164 64 L78 148 L166 148" stroke="#1CB0F6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7"/>
+  <path d="M154 138 L168 148 L154 158" stroke="#1CB0F6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Hand with index finger pointing -->
+  <path d="M98 218 L102 182 L142 182 L146 218 Z" fill="#F4BE96" stroke="#2D2A26" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M112 134 L112 64 C112 54, 130 54, 130 64 L130 134 Z" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5" stroke-linejoin="round"/>
+  <rect x="90" y="126" width="66" height="58" rx="22" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5"/>
+  <path d="M126 128 L126 148 M140 128 L140 148" stroke="#2D2A26" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M92 154 C106 144, 130 146, 138 158" stroke="#2D2A26" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Glowing index tip highlight -->
+  <circle cx="121" cy="62" r="7" fill="#58CC02" stroke="#FFFFFF" stroke-width="2.5"/>
+</svg>

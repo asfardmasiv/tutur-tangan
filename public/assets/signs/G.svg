@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+  <rect width="240" height="240" rx="28" fill="#E8F5E9"/>
+  <circle cx="120" cy="122" r="88" fill="#FFFFFF" stroke="#C8E6C9" stroke-width="3"/>
+  <!-- Stacked fists vertical guide -->
+  <path d="M120 56 L120 186" stroke="#58CC02" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="6 6"/>
+  <!-- Bottom fist -->
+  <path d="M98 218 L102 184 L138 184 L142 218 Z" fill="#F4BE96" stroke="#2D2A26" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="82" y="132" width="76" height="54" rx="22" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5"/>
+  <path d="M98 134 L98 156 M114 134 L114 156 M130 134 L130 156 M146 134 L146 156" stroke="#2D2A26" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M84 156 C96 148, 126 150, 134 162" stroke="#2D2A26" stroke-width="4" stroke-linecap="round"/>
+  <!-- Top fist stacked above -->
+  <rect x="82" y="64" width="76" height="54" rx="22" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5"/>
+  <path d="M98 66 L98 88 M114 66 L114 88 M130 66 L130 88 M146 66 L146 88" stroke="#2D2A26" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M84 88 C96 80, 126 82, 134 94" stroke="#2D2A26" stroke-width="4" stroke-linecap="round"/>
+  <!-- Contact highlight between fists -->
+  <circle cx="120" cy="125" r="6" fill="#58CC02" stroke="#FFFFFF" stroke-width="2"/>
+</svg>

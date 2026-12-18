@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+  <rect width="240" height="240" rx="28" fill="#E8F5E9"/>
+  <circle cx="120" cy="122" r="88" fill="#FFFFFF" stroke="#C8E6C9" stroke-width="3"/>
+  <!-- Bottom open palm (horizontal flat hand) -->
+  <rect x="48" y="142" width="144" height="30" rx="15" fill="#F4BE96" stroke="#2D2A26" stroke-width="4.5"/>
+  <path d="M74 142 L74 172 M166 142 L166 172" stroke="#C98A5E" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Top hand: 2 fingers (Index, Middle) resting downward on palm = N -->
+  <path d="M94 36 L146 36 L142 72 L98 72 Z" fill="#F4BE96" stroke="#2D2A26" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="88" y="64" width="64" height="42" rx="16" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5"/>
+  <!-- 2 vertical legs of N -->
+  <path d="M98 94 L98 145 C98 153, 116 153, 116 145 L116 94 Z" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M124 94 L124 145 C124 153, 142 153, 142 145 L142 94 Z" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- 2 contact dots highlighting N -->
+  <circle cx="107" cy="145" r="5" fill="#1CB0F6" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="133" cy="145" r="5" fill="#1CB0F6" stroke="#FFFFFF" stroke-width="1.5"/>
+</svg>

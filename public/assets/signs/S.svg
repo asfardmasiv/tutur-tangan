@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+  <rect width="240" height="240" rx="28" fill="#E8F5E9"/>
+  <circle cx="120" cy="122" r="88" fill="#FFFFFF" stroke="#C8E6C9" stroke-width="3"/>
+  <!-- S dashed guide -->
+  <path d="M148 70 C90 58, 76 106, 120 120 C164 134, 150 182, 92 170" stroke="#58CC02" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="6 6"/>
+  <!-- Left hand: C facing right -->
+  <path d="M52 214 L58 176 L92 176 L98 214 Z" fill="#F4BE96" stroke="#2D2A26" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M114 76 C70 68, 56 104, 62 134 C68 164, 96 172, 114 156 C122 149, 112 136, 102 142 C90 150, 80 138, 80 120 C80 100, 92 92, 106 96 C116 99, 124 80, 114 76 Z" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Right hand: C facing left, interlocking -->
+  <path d="M142 214 L148 176 L182 176 L188 214 Z" fill="#F4BE96" stroke="#2D2A26" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M126 76 C170 68, 184 104, 178 134 C172 164, 144 172, 126 156 C118 149, 128 136, 138 142 C150 150, 160 138, 160 120 C160 100, 148 92, 134 96 C124 99, 116 80, 126 76 Z" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Center interlock highlight -->
+  <circle cx="120" cy="118" r="6" fill="#58CC02" stroke="#FFFFFF" stroke-width="2"/>
+</svg>

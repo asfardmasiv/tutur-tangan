@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+  <rect width="240" height="240" rx="28" fill="#E8F5E9"/>
+  <circle cx="120" cy="122" r="88" fill="#FFFFFF" stroke="#C8E6C9" stroke-width="3"/>
+  <!-- K dashed guide -->
+  <path d="M80 54 L80 176 M156 62 L86 116 L158 166" stroke="#58CC02" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+  <!-- Left hand: vertical index stem -->
+  <path d="M58 216 L62 178 L96 178 L100 216 Z" fill="#F4BE96" stroke="#2D2A26" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M70 134 L70 56 C70 46, 90 46, 90 56 L90 134 Z" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5" stroke-linejoin="round"/>
+  <rect x="58" y="130" width="44" height="50" rx="16" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5"/>
+  <!-- Right hand: 2 fingers (V) touching middle of stem -->
+  <path d="M188 214 L168 176 L194 162 L212 200 Z" fill="#F4BE96" stroke="#2D2A26" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M150 108 L96 76 C88 71, 98 55, 106 60 L162 94 Z" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M152 118 L98 142 C89 146, 82 130, 91 126 L146 102 Z" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5" stroke-linejoin="round"/>
+  <rect x="142" y="92" width="46" height="66" rx="18" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5"/>
+  <!-- Center touch highlight -->
+  <circle cx="94" cy="112" r="6" fill="#58CC02" stroke="#FFFFFF" stroke-width="2"/>
+</svg>

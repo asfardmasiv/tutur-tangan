@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+  <rect width="240" height="240" rx="28" fill="#E8F5E9"/>
+  <circle cx="120" cy="122" r="88" fill="#FFFFFF" stroke="#C8E6C9" stroke-width="3"/>
+  <!-- E 3-bar dashed guide -->
+  <path d="M104 68 L184 68 M104 96 L186 96 M104 124 L182 124" stroke="#58CC02" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="6 6"/>
+  <!-- Wrist on left -->
+  <path d="M28 112 L74 106 L74 156 L28 160 Z" fill="#F4BE96" stroke="#2D2A26" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Three horizontal extended fingers (Index, Middle, Ring = 3 bars of E) -->
+  <path d="M98 62 L170 62 C180 62, 180 80, 170 80 L98 80 Z" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M98 88 L174 88 C184 88, 184 106, 174 106 L98 106 Z" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M98 114 L166 114 C176 114, 176 132, 166 132 L98 132 Z" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Palm base -->
+  <rect x="64" y="64" width="52" height="94" rx="22" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5"/>
+  <!-- Curled pinky & thumb tucked underneath -->
+  <rect x="92" y="134" width="38" height="22" rx="11" fill="#F4BE96" stroke="#2D2A26" stroke-width="4"/>
+  <path d="M76 122 C82 138, 102 146, 118 140" stroke="#2D2A26" stroke-width="4" stroke-linecap="round"/>
+</svg>

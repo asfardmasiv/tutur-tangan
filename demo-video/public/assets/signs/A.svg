@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+  <rect width="240" height="240" rx="28" fill="#E8F5E9"/>
+  <circle cx="120" cy="122" r="88" fill="#FFFFFF" stroke="#C8E6C9" stroke-width="3"/>
+  <!-- A-shape dashed guide -->
+  <path d="M84 134 L120 50 L156 134" stroke="#58CC02" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+  <!-- Left wrist & fist -->
+  <path d="M46 212 L62 168 L94 178 L80 216 Z" fill="#F4BE96" stroke="#2D2A26" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Left angled index finger pointing to top peak -->
+  <path d="M74 136 L112 62 C117 52, 130 58, 125 69 L92 144 Z" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Left curled fist -->
+  <rect x="50" y="126" width="46" height="50" rx="18" transform="rotate(-14 50 126)" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5"/>
+  <path d="M70 132 L86 156" stroke="#C98A5E" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Right wrist & fist -->
+  <path d="M194 212 L178 168 L146 178 L160 216 Z" fill="#F4BE96" stroke="#2D2A26" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Right angled index finger meeting left fingertip at top peak -->
+  <path d="M166 136 L128 62 C123 52, 110 58, 115 69 L148 144 Z" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Right curled fist -->
+  <rect x="144" y="116" width="46" height="50" rx="18" transform="rotate(14 144 116)" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5"/>
+  <path d="M170 132 L154 156" stroke="#C98A5E" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Touch point highlight at peak -->
+  <circle cx="120" cy="60" r="6" fill="#58CC02" stroke="#FFFFFF" stroke-width="2"/>
+  <!-- Crossbar cue (horizontal thumbs/visual A hint) -->
+  <path d="M98 112 L142 112" stroke="#1CB0F6" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="5 5"/>
+</svg>

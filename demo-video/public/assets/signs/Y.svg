@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+  <rect width="240" height="240" rx="28" fill="#E8F5E9"/>
+  <circle cx="120" cy="122" r="88" fill="#FFFFFF" stroke="#C8E6C9" stroke-width="3"/>
+  <!-- Y dashed guide -->
+  <path d="M84 52 L120 112 L156 52 M120 112 L120 182" stroke="#1CB0F6" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+  <!-- Top V hand (upper Y branches) -->
+  <path d="M98 112 L78 52 C75 42, 93 36, 96 46 L116 104 Z" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M124 104 L144 46 C147 36, 165 42, 162 52 L142 112 Z" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5" stroke-linejoin="round"/>
+  <rect x="92" y="96" width="56" height="42" rx="16" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5"/>
+  <!-- Bottom vertical index hand (Y stem) -->
+  <path d="M100 218 L104 186 L138 186 L142 218 Z" fill="#F4BE96" stroke="#2D2A26" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M111 174 L111 124 C111 114, 129 114, 129 124 L129 174 Z" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5" stroke-linejoin="round"/>
+  <rect x="96" y="164" width="48" height="36" rx="14" fill="#F4BE96" stroke="#2D2A26" stroke-width="4.5"/>
+  <!-- Junction highlight -->
+  <circle cx="120" cy="118" r="6" fill="#58CC02" stroke="#FFFFFF" stroke-width="2"/>
+</svg>

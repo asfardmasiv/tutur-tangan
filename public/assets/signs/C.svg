@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+  <rect width="240" height="240" rx="28" fill="#E8F5E9"/>
+  <circle cx="120" cy="122" r="88" fill="#FFFFFF" stroke="#C8E6C9" stroke-width="3"/>
+  <!-- Wrist & forearm -->
+  <path d="M96 218 L100 176 L146 176 L152 218 Z" fill="#F4BE96" stroke="#2D2A26" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Back fingers shadow (curved C depth) -->
+  <path d="M138 66 C100 54, 72 78, 70 112 C68 148, 92 174, 134 176 L152 172 C158 142, 162 110, 152 82 Z" fill="#E9AB80" stroke="#2D2A26" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Main curved fingers forming upper C arch -->
+  <path d="M168 92 C164 72, 146 58, 120 58 C88 58, 66 84, 66 118 C66 154, 92 178, 126 178 C144 178, 158 172, 168 160 C174 152, 169 140, 159 142 C148 145, 138 152, 124 152 C104 152, 92 138, 92 118 C92 98, 104 84, 126 84 C140 84, 150 92, 156 100 C162 106, 170 102, 168 92 Z" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Finger crease lines on top arch -->
+  <path d="M126 59 C136 66, 144 74, 148 86" stroke="#C98A5E" stroke-width="3" stroke-linecap="round"/>
+  <path d="M108 62 C118 68, 126 76, 130 85" stroke="#C98A5E" stroke-width="3" stroke-linecap="round"/>
+  <!-- Thumb crease & nail hint -->
+  <path d="M156 144 C150 146, 146 152, 148 158" stroke="#C98A5E" stroke-width="3" stroke-linecap="round"/>
+  <!-- Subtle C arc guide -->
+  <path d="M174 102 C180 112, 180 130, 174 140" stroke="#58CC02" stroke-width="4" stroke-linecap="round" stroke-dasharray="6 6"/>
+</svg>

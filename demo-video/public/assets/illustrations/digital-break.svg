@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" fill="none">
+  <rect width="360" height="200" rx="20" fill="#E8F5E9"/>
+  <!-- Soft sage hills / calm horizon (20-20-20 distant view) -->
+  <path d="M0 155 Q90 120 180 148 T360 135 L360 200 L0 200 Z" fill="#C8E6C9"/>
+  <path d="M0 172 Q110 148 220 168 T360 158 L360 200 L0 200 Z" fill="#A5D6A7"/>
+  <!-- Gentle sun -->
+  <circle cx="290" cy="54" r="22" fill="#FFEFD0" stroke="#FFC800" stroke-width="3"/>
+  <!-- Resting eyes illustration -->
+  <g transform="translate(88, 72)">
+    <rect x="-12" y="-12" width="112" height="56" rx="28" fill="#FFFFFF" stroke="#4CAF50" stroke-width="3"/>
+    <path d="M12 18 Q24 30 36 18" stroke="#005313" stroke-width="4" stroke-linecap="round"/>
+    <path d="M52 18 Q64 30 76 18" stroke="#005313" stroke-width="4" stroke-linecap="round"/>
+    <path d="M18 26 L14 31 M24 28 L24 34 M30 26 L34 31" stroke="#4CAF50" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M58 26 L54 31 M64 28 L64 34 M70 26 L74 31" stroke="#4CAF50" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <!-- Stretching open hand on right -->
+  <g transform="translate(215, 68)">
+    <circle cx="34" cy="40" r="34" fill="#FFFFFF" stroke="#4CAF50" stroke-width="3"/>
+    <path d="M22 52 L22 30 C22 25 28 25 28 30 L28 40 L31 24 C31 19 37 19 37 24 L37 39 L40 26 C40 21 46 21 46 26 L46 42 L50 32 C50 28 55 29 54 34 L48 54 C46 60 39 63 32 63 C25 63 22 58 22 52 Z" fill="#FFD6B3" stroke="#2D2A26" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M12 42 L18 46" stroke="#58CC02" stroke-width="3" stroke-linecap="round"/>
+    <path d="M58 34 L64 30" stroke="#58CC02" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- Floating calm leaves -->
+  <path d="M44 46 C54 34, 68 38, 62 50 C56 60, 42 56, 44 46 Z" fill="#58CC02" opacity="0.75"/>
+  <path d="M312 108 C322 98, 334 102, 328 112 C322 120, 310 116, 312 108 Z" fill="#4CAF50" opacity="0.75"/>
+</svg>

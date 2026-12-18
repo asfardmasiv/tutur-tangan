@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-light-surface text-light-on-surface font-body antialiased transition-colors duration-300;
+  }
+}
+
+@keyframes gentle-pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scale(1.04);
+    opacity: 1;
+  }
+}
+
+.animate-gentle-pulse {
+  animation: gentle-pulse 3s ease-in-out infinite;
+}
+
+/* Umpan Balik Visual Lembut: latar belakang lebih teduh & minim animasi cepat */
+html.gentle-visuals body,
+html.gentle-visuals .bg-light-surface {
+  background-color: #F4FAF5;
+}
+
+html.gentle-visuals .animate-gentle-pulse,
+html.gentle-visuals .animate-pulse {
+  animation: none !important;
+}

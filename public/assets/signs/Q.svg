@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+  <rect width="240" height="240" rx="28" fill="#E8F5E9"/>
+  <circle cx="120" cy="122" r="88" fill="#FFFFFF" stroke="#C8E6C9" stroke-width="3"/>
+  <!-- Q dashed guide -->
+  <circle cx="104" cy="108" r="38" stroke="#58CC02" stroke-width="3.5" stroke-dasharray="6 6"/>
+  <path d="M122 128 L168 170" stroke="#58CC02" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="6 6"/>
+  <!-- Left hand: O shape -->
+  <path d="M70 214 L76 176 L112 176 L118 214 Z" fill="#F4BE96" stroke="#2D2A26" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M72 110 C72 68, 136 68, 136 110 C136 152, 72 152, 72 110 Z" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5"/>
+  <circle cx="104" cy="110" r="18" fill="#FFFFFF" stroke="#2D2A26" stroke-width="4"/>
+  <!-- Right hand: index finger entering bottom-right as Q tail -->
+  <path d="M188 216 L166 184 L194 166 L216 198 Z" fill="#F4BE96" stroke="#2D2A26" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M162 158 L118 122 C110 116, 122 102, 130 108 L174 144 Z" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5" stroke-linejoin="round"/>
+  <rect x="150" y="138" width="46" height="46" rx="18" fill="#FFD6B3" stroke="#2D2A26" stroke-width="4.5"/>
+  <!-- Tail highlight -->
+  <circle cx="126" cy="124" r="6" fill="#58CC02" stroke="#FFFFFF" stroke-width="2"/>
+</svg>
